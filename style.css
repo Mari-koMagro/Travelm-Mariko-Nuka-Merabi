@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.first {
+    display: flex;
+    position: relative;
+}
+.first img {
+    width: 1071px;
+    height: 749px;
+    border-radius: 10px;
+}
+.onac {
+    background-color: #EDEDED;
+    border-radius: 10px;
+    width: 542px;
+    height: 476px;
+    position: absolute;
+    left: 800px;
+    top: 100px;
+}
+.onac h2 {
+    color:#0499DD;
+    font-size: 24px;
+    padding: 61px 85px;
+}
+.onac p {
+    padding-left: 85px;
+    padding-bottom: 20px;
+    color: #282828;
+}
+.second {
+    margin: 160px;
+}
+.title {
+    color: #0499DD;
+}
+.bus {
+    display: flex;
+    margin-bottom: 40px;
+    margin-right: 40px;
+}
+.bus img {
+    width: 75px;
+    height: 75px;
+    margin-right: 15px;
+}
+.bus h3 {
+    color: #0499DD;
+    padding-bottom: 10px;
+}
+.buslist {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 60px 0px 30px 0px;
+}
+.btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.btn p {
+    width: 500px;
+    text-align: center;
+    margin: 10px ;
+    color: #282828;
+}
+.btn button {
+    border: none;
+    border-radius: 20px;
+    color: white;
+    padding: 15px 50px;
+    background: linear-gradient(to right, #0499DD, #17C1BC);
+}
+.title2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 160px;
+}
+.title2 h2 {
+    color: #0499DD;
+}
+.title2 p {
+    padding-top: 10px;
+    text-decoration: underline;
+}
+.images img {
+    width: 480px;
+    border-radius: 10px;
+    margin: 10px;
+}
+.images {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
